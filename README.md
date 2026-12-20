@@ -1,6 +1,6 @@
 # k-education-grader
 
-K1968 · 测试评分汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1968 · 测试评分汇总 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 多维度加权评测评分汇总器，要求权重总和恰好等于 100 且代码编译通过，按及格线判定等级并防止未编译得分。
 
@@ -11,7 +11,7 @@ K1968 · 测试评分汇总 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import education_grader;`：
 
 ```sh
-k add kense-labs/k-education-grader --version "^0.1.0"
+k add kense-labs/k-education-grader --version "^0.1.1"
 k lock
 k audit
 ```
