@@ -1,6 +1,6 @@
 package {
     name = "education_grader"
-    version = "0.1.1"
+    version = "0.1.2"
     license = "MIT"
     edition = "2026"
     description = "K1968 K 测试评分汇总 (行业与生态 / 开发者文档与教学)"
