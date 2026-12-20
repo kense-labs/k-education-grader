@@ -1,7 +1,7 @@
 namespace education_grader;
 
 import std;
-import .internal.core;
+import .internal.education_grader_core;
 
 struct GradeReport {
     ok:          bool = false,
@@ -37,5 +37,5 @@ fn grade(compiled: bool, scores: const i64[:], weights: const i64[:], n: i64) ->
         return GradeReport { ok: false, rc: 3, .. };
     }
     let total = weighted / 100;
-    return GradeReport { ok: true, rc: 0, total_score: total, grade_band: core::letter_grade(total) };
+    return GradeReport { ok: true, rc: 0, total_score: total, grade_band: education_grader_core::letter_grade(total) };
 }
