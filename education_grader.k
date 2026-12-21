@@ -10,14 +10,14 @@ struct GradeReport {
     grade_band:  i64  = 0,
 }
 
-fn grader_diagnostic(rc: i64) -> const u8[:] {
+inline fn grader_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "uncompiled_submission_zero_score"; }
     if rc == 2 { return "invalid_item_score_or_weight"; }
     return "rubric_weights_must_sum_to_100";
 }
 
-fn grade(compiled: bool, scores: const i64[:], weights: const i64[:], n: i64) -> GradeReport {
+inline fn grade(compiled: bool, scores: const i64[:], weights: const i64[:], n: i64) -> GradeReport {
     if !compiled {
         return GradeReport { ok: false, rc: 1, total_score: 0, grade_band: 1 };
     }
